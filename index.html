@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>西湖 · 人间天堂 | H5 互动游览</title>
+<meta name="author" content="张宇煌">
+<meta name="description" content="杭州西湖主题 H5 互动页面：景点背景、历史文化、西湖十景、周边美食与交通攻略。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+
+    <!-- ═══════════ 第 1 页 · 封面 ═══════════ -->
+    <section class="page page-cover active" data-title="封面">
+      <div class="cover-inner">
+        <p class="cover-kicker">世界文化遗产 · 国家 5A 级旅游景区</p>
+        <div class="cover-title-row">
+          <h1 class="cover-title">西湖</h1>
+          <div class="cover-side">
+            <span class="seal" aria-hidden="true">湖山<br>印记</span>
+            <p class="cover-sub">人间天堂 · 杭州</p>
+          </div>
+        </div>
+        <p class="cover-en">WEST LAKE · HANGZHOU</p>
+        <figure class="scroll-figure">
+          <img src="assets/cover_dusk.jpg" alt="暮色中的西湖：集贤亭剪影与远处雷峰塔">
+          <figcaption>暮色西湖 · 集贤亭与雷峰塔遥相呼应</figcaption>
+        </figure>
+        <p class="cover-intro">三面云山一面城，一湖碧水映千年。<br>
+          从白居易的绿杨阴里，到苏东坡的水光潋滟，<br>
+          西湖是中国人心中最柔软的一幅山水长卷。</p>
+        <button class="btn-start" id="btnStart" type="button">开始游览<span class="btn-arrow">→</span></button>
+        <p class="cover-hint">点击左右箭头或底部圆点切换页面</p>
+      </div>
+      <footer class="page-foot">
+        <span>图片来源：<a href="credits.html">Wikimedia Commons（详见素材来源）</a></span>
+        <span>作者 · 张宇煌</span>
+      </footer>
+    </section>
+
+    <!-- ═══════════ 第 2 页 · 概览与历史文化 ═══════════ -->
+    <section class="page" data-title="历史文化">
+      <header class="page-head">
+        <span class="chapter">壹</span>
+        <div>
+          <h2 class="page-title">千年湖山</h2>
+          <p class="page-sub">景点背景 · 地理位置 · 历史文化</p>
+        </div>
+      </header>
+      <div class="page-body">
+        <div class="stat-row">
+          <div class="stat"><b>浙江 · 杭州</b><span>西湖区 · 城市西缘</span></div>
+          <div class="stat"><b>6.38 km²</b><span>湖面水域面积</span></div>
+          <div class="stat"><b>2011 年</b><span>列入世界文化遗产</span></div>
+        </div>
+        <figure class="wide-figure">
+          <img src="assets/baCauseway.jpg" alt="从宝石山俯瞰西湖与白堤，远处为杭州城区">
+          <figcaption>宝石山俯瞰：白堤横卧湖上，湖城相依（图：Wikimedia Commons）</figcaption>
+        </figure>
+        <div class="hist-list">
+          <div class="hist-item">
+            <span class="hist-tag">唐</span>
+            <p><b>白居易与白堤</b>——唐长庆年间白居易任杭州刺史，疏浚六井、筑堤蓄水，离任时留下「最爱湖东行不足，绿杨阴里白沙堤」。</p>
+          </div>
+          <div class="hist-item">
+            <span class="hist-tag">宋</span>
+            <p><b>苏东坡与苏堤</b>——北宋元祐年间苏轼二度守杭，浚湖筑堤，堤上建六桥、植桃柳，「苏堤春晓」自此居十景之首。</p>
+          </div>
+          <div class="hist-item">
+            <span class="hist-tag">传说</span>
+            <p><b>白蛇传</b>——断桥相会、水漫金山、雷峰塔下，白娘子与许仙的传说让西湖的一桥一塔都有了温度。</p>
+          </div>
+        </div>
+      </div>
+      <footer class="page-foot">
+        <span>图片来源：<a href="credits.html">Wikimedia Commons（详见素材来源）</a></span>
+        <span>作者 · 张宇煌</span>
+      </footer>
+    </section>
+
+    <!-- ═══════════ 第 3 页 · 景点特色 ═══════════ -->
+    <section class="page" data-title="十景撷英">
+      <header class="page-head">
+        <span class="chapter">贰</span>
+        <div>
+          <h2 class="page-title">十景撷英</h2>
+          <p class="page-sub">景点特色 · 西湖十景精选四景</p>
+        </div>
+      </header>
+      <div class="page-body">
+        <div class="scene-grid">
+          <article class="scene-card">
+            <img src="assets/sudi.jpg" alt="苏堤春晓：堤上垂柳夹道，两侧湖水粼粼">
+            <div class="scene-txt">
+              <h3>苏堤春晓</h3>
+              <p>三公里长堤纵贯南北，春日桃柳相间，「六桥烟柳」如入画屏。</p>
+            </div>
+          </article>
+          <article class="scene-card">
+            <img src="assets/duanqiao.jpg" alt="断桥一带鸟瞰：白堤东端与里湖水面">
+            <div class="scene-txt">
+              <h3>断桥残雪</h3>
+              <p>白堤东端第一桥，雪后桥面若隐若断，也是白娘子与许仙相会处。</p>
+            </div>
+          </article>
+          <article class="scene-card">
+            <img src="assets/santan.jpg" alt="三潭印月：湖中三座石塔与远山">
+            <div class="scene-txt">
+              <h3>三潭印月</h3>
+              <p>湖中有岛、岛中有湖，三座石塔月夜映烛，人民币一元纸币背面即此景。</p>
+            </div>
+          </article>
+          <article class="scene-card">
+            <img src="assets/leifeng.jpg" alt="雷峰夕照：夕阳下雷峰塔剪影与湖面金光">
+            <div class="scene-txt">
+              <h3>雷峰夕照</h3>
+              <p>夕照山上雷峰塔，晚霞镀金、塔影横湖，「雷峰如老衲」静观千年。</p>
+            </div>
+          </article>
+        </div>
+        <p class="scene-note">「西湖十景」肇始于南宋画院题名，四时朝暮、晴雨雪月各有意境；四景之外，尚有平湖秋月、曲院风荷、花港观鱼等，待你亲访。</p>
+      </div>
+      <footer class="page-foot">
+        <span>图片来源：<a href="credits.html">Wikimedia Commons（详见素材来源）</a></span>
+        <span>作者 · 张宇煌</span>
+      </footer>
+    </section>
+
+    <!-- ═══════════ 第 4 页 · 周边与美食 ═══════════ -->
+    <section class="page" data-title="湖畔烟火">
+      <header class="page-head">
+        <span class="chapter">叁</span>
+        <div>
+          <h2 class="page-title">湖畔烟火</h2>
+          <p class="page-sub">周边特色 · 杭帮风味</p>
+        </div>
+      </header>
+      <div class="page-body">
+        <div class="duo-row">
+          <article class="duo-card">
+            <img src="assets/hefang.jpg" alt="河坊街：青石板路与仿古商铺">
+            <h3>河坊街</h3>
+            <p>南宋御街遗韵，青石板路上老字号云集，胡庆余堂、王星记扇庄皆在其间。</p>
+          </article>
+          <article class="duo-card">
+            <img src="assets/longjing.jpg" alt="龙井村茶园：山坡上层层茶垄">
+            <h3>龙井村茶园</h3>
+            <p>狮峰山下茶垄层叠，明前龙井「色绿、香郁、味甘、形美」，可入村问茶。</p>
+          </article>
+        </div>
+        <article class="band-card">
+          <img src="assets/louwailou.jpg" alt="楼外楼：孤山南麓金顶临湖酒楼">
+          <div class="band-txt">
+            <h3>楼外楼 · 始创 1848</h3>
+            <p>孤山南麓、临湖而立的百年名楼，「山外青山楼外楼」，西湖醋鱼的正宗出处。</p>
+          </div>
+        </article>
+        <div class="food-row">
+          <article class="food-card">
+            <img src="assets/cuyu.jpg" alt="西湖醋鱼：糖醋汁浇淋的整鱼">
+            <h3>西湖醋鱼</h3>
+            <p>草鱼汆熟浇糖醋汁，酸甜滑嫩。</p>
+          </article>
+          <article class="food-card">
+            <img src="assets/xiaren.jpg" alt="龙井虾仁：白嫩虾仁缀以龙井茶叶">
+            <h3>龙井虾仁</h3>
+            <p>河虾仁配明前茶，清鲜雅致。</p>
+          </article>
+          <article class="food-card food-text">
+            <span class="food-glyph" aria-hidden="true">糕</span>
+            <h3>定胜糕</h3>
+            <p>河坊街现蒸米糕，松软微甜，讨个好彩头。</p>
+          </article>
+        </div>
+      </div>
+      <footer class="page-foot">
+        <span>图片来源：<a href="credits.html">Wikimedia Commons（详见素材来源）</a></span>
+        <span>作者 · 张宇煌</span>
+      </footer>
+    </section>
+
+    <!-- ═══════════ 第 5 页 · 交通攻略 ═══════════ -->
+    <section class="page" data-title="行舟问路">
+      <header class="page-head">
+        <span class="chapter">肆</span>
+        <div>
+          <h2 class="page-title">行舟问路</h2>
+          <p class="page-sub">推荐交通 · 游览贴士</p>
+        </div>
+      </header>
+      <div class="page-body">
+        <figure class="wide-figure">
+          <img src="assets/boat.jpg" alt="西湖湖滨码头的金色龙舟画舫">
+          <figcaption>湖滨码头龙舟画舫，可泛舟至三潭印月（图：Wikimedia Commons）</figcaption>
+        </figure>
+        <div class="traffic-list">
+          <div class="traffic-item">
+            <span class="traffic-ico">铁</span>
+            <div><h3>地铁直达</h3><p>地铁 1 号线「龙翔桥」站出站，步行约 500 米即达湖滨一公园。</p></div>
+          </div>
+          <div class="traffic-item">
+            <span class="traffic-ico">环</span>
+            <div><h3>环湖漫游</h3><p>环湖公交 51 / 52 路串联湖畔各景；观光电瓶车招手即停、随上随下。</p></div>
+          </div>
+          <div class="traffic-item">
+            <span class="traffic-ico">舟</span>
+            <div><h3>游船码头</h3><p>湖滨、花港、中山公园等码头均可登船，画舫与手划船直达湖心诸岛。</p></div>
+          </div>
+          <div class="traffic-item">
+            <span class="traffic-ico">时</span>
+            <div><h3>最佳时节</h3><p>春赏苏堤桃柳、秋闻满陇桂雨；清晨与薄暮人少景幽，四季皆宜。</p></div>
+          </div>
+        </div>
+        <p class="end-line">—— 湖山有幸，与君同游 ——</p>
+      </div>
+      <footer class="page-foot">
+        <span>图片来源：<a href="credits.html">Wikimedia Commons（详见素材来源）</a></span>
+        <span>作者 · 张宇煌</span>
+      </footer>
+    </section>
+
+    <!-- ═══════════ 导航 ═══════════ -->
+    <button class="nav-arrow nav-prev" id="btnPrev" type="button" aria-label="上一页">‹</button>
+    <button class="nav-arrow nav-next" id="btnNext" type="button" aria-label="下一页">›</button>
+    <nav class="dots" id="dots" aria-label="页面导航"></nav>
+    <div class="page-indicator" id="indicator">1 / 5</div>
+  </div>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
